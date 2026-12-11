@@ -12,7 +12,7 @@ image:
   # -- Twenty container image repository.
   repository: twentycrm/twenty
   # -- Twenty image tag.
-  tag: "v2.65.1@sha256:be75cb8e66e1ae66e9cd934e92ef3b439afd9d9f46b718b79d03a0bafc3242a5"
+  tag: "v2.71.0@sha256:3659a3aff843cd007108a8b23b7b5d22a4acd7c8590c4d24e3d4d5faf854fe56"
   # -- Container image pull policy.
   pullPolicy: IfNotPresent
 

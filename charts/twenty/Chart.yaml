@@ -4,7 +4,7 @@ description: Twenty CRM
 type: application
 version: 0.1.11
 # renovate: image=twentycrm/twenty
-appVersion: v2.65.1
+appVersion: v2.71.0
 home: https://twenty.com
 sources:
   - https://github.com/twentyhq/twenty
