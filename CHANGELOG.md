@@ -1,4 +1,10 @@
 # Changelog
+## [0.1.12] - 2026-12-13
+
+### Dependencies
+
+- Update twentycrm/twenty docker tag to v2.71.0 (#47)
+
 ## [0.1.11] - 2026-11-28
 
 ### Dependencies
